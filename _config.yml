@@ -3,13 +3,13 @@ repository: tomjoht/documentation-theme-jekyll
 output: web
 # this property is useful for conditional filtering of content that is separate from the PDF.
 
-topnav_title: Revitalizing Kurukh
+topnav_title: ReKurukh Project
 # this appears on the top navigation bar next to the home button
 
 site_title: Revitalizing Kurukh
 # this appears in the html browser tab for the site title (seen mostly by search engines, not users)
 
-company_name: ReKurukh
+company_name: ReKurukh Project / Anmol Kerketta
 # this appears in the footer
 
 # github_editme_path: tomjoht/documentation-theme-jekyll/blob/gh-pages/
@@ -41,7 +41,7 @@ feedback_email: anmolkerketta2005@gmail.com
 # feedback_disable: true
 # if you uncomment the previous line, the Feedback link gets removed
 
-feedback_text: "Write to me <3"
+feedback_text: "Write to me ♡"
 # if you uncomment the previous line, it changes the Feedback text
 
 # feedback_link: "http://helpy.io/"

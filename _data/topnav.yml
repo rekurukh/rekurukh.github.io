@@ -3,32 +3,30 @@
 topnav:
 - title: Topnav
   items:
+    - title: YouTube
+      external_url: https://www.youtube.com/@ReKurukh
     - title: GitHub
-      external_url: https://github.com/tomjoht/documentation-theme-jekyll
-    - title: News
-      url: /news
+      external_url: https://github.com/rekurukh/rekurukh.github.io/
 
 #Topnav dropdowns
 topnav_dropdowns:
 - title: Topnav dropdowns
   folders:
-    - title: Jekyll Help
+    - title: Dictionaries
       folderitems:
-        - title: Jekyll Talk
-          external_url: https://talk.jekyllrb.com
-        - title: Jekyll documentation
-          external_url: http://jekyllrb.com/docs/home/
-        - title: Jekyll on Stack Overflow
-          external_url: http://stackoverflow.com/questions/tagged/jekyll
-        - title: Jekyll on my blog
-          external_url: http://idratherbewriting.com/category-jekyll/
-    - title: Products
+        - title: KRX-ENG Grignard (1924)
+          external_url: https://archive.org/details/in.ernet.dli.2015.211105/page/n7/mode/2up
+        - title: KRX-ENG Hahn (1903)
+          external_url: https://archive.org/details/dli.ministry.03572/mode/2up
+        - title: KRX-HIN उराँव (2022) (₹🔒)
+          external_url: https://www.onetouchbook.com/products/kurukh-hindi-kosh-dictionary
+    - title: Grammar
       folderitems:
-        - title: Jekyll Documentation Theme
-          url: /mydoc_introduction.html
-        - title: Product 1
-          url: /p1_landing_page.html
-        - title: Product 2
-          url: /p2_landing_page.html
-
-# Copyright 2021 Google LLC
+        - title: Hahn (1900)
+          external_url: https://archive.org/details/kurukhgrammar00hahniala/kurukhgrammar00hahniala/mode/2up
+    - title: Folklore
+      folderitems:
+        - title: [TRANSL.] Grignard (1931)
+          external_url: https://archive.org/details/in.ernet.dli.2015.124561/page/n5/mode/2up
+        - title: [UNTRANSL.] Hahn (1905)
+          external_url: https://archive.org/details/dli.csl.5709/mode/2up

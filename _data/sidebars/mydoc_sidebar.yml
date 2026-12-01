@@ -6,10 +6,6 @@ entries:
   version:
   folders:
   
-  - title: Home
-    url: /index.html
-    output: web, pdf
-  
   - title: Folklore
     output: web, pdf
     

@@ -5,8 +5,18 @@ entries:
   product: Revitalizing Kurukh
   version:
   folders:
-
-
+  
+  - title: Home
+    url: /index.html
+    output: web, pdf
+  
+  - title: Folklore
+    output: web, pdf
+    
+    folderitems:
+    - title: The Lodhas and the Assurs
+      url: /lodhar_dara_assurar.html
+      output: web, pdf
   # - title:
   #   output: pdf
   #   type: frontmatter
@@ -253,14 +263,6 @@ entries:
   #   - title: Troubleshooting
   #     url: /mydoc_troubleshooting.html
   #     output: web, pdf
-
-  - title: Folklore
-    output: web, pdf
-    
-    folderitems:
-    - title: The Lodhas and the Assurs
-      url: /lodhar_dara_assurar.html
-      output: web, pdf
 
   # - title: Tag archives
   #   output: web

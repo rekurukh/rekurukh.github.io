@@ -3,6 +3,8 @@
 topnav:
 - title: Topnav
   items:
+    - title: Home
+      url: /index.html
     - title: YouTube
       external_url: https://www.youtube.com/@ReKurukh
     - title: GitHub

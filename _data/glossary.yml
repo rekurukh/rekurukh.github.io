@@ -12,7 +12,7 @@ intrepid: "Brave and courageous especially in a difficult, dangerous situation."
 
 A: "that, those"
 
-AbIrim: "at that very moment, right then"
+Abirim: "at that very moment, right then"
 
 abRA: "that, those"
 
@@ -84,7 +84,7 @@ arkhin: "(to) liquor made from Mahua flowers"
 
 As: "he"
 
-assUrar: "The Asur people, a tribe"
+asUrar: "The Asur people, a tribe"
 
 Aulantim: "from that very day, since that very day"
 
@@ -116,7 +116,7 @@ bEs-bEs: "elegant, beautiful"
 
 bhAi: "brother"
 
-bhAir: "brothers"
+bhair: "brothers"
 
 bhel: "or, alternatively"
 
@@ -158,19 +158,21 @@ DhicuA: "the Greater Coucal bird, the Crow Pheasant bird"
 
 DhicuAgahi: "(of) the Greater Coucal's, the Crow Pheasant's"
 
-dhukA: "work the bellows / melt or reduce to a liquid state"
+dhukA: "smelt / work the bellows (imperative) (s. m.) (pl.)"
 
-dhukAge: "(to, for) work the bellows / melt or reduce to a liquid state"
+dhukA2: "smelt / work the bellows (conjuctive)"
 
-dhukAlagyar: "(they) began to work the bellows / melt or reduce to a liquid state"
+dhukAge: "(to, for) smelt / work the bellows"
 
-dhukdar: "(you pl.) work the bellows, melt or reduce to a liquid state"
+dhukAlagyar: "(they) began to smelt / work the bellows"
 
-dhuknar: "(they) work the bellows, melt or reduce to a liquid state"
+dhukdar: "(you pl.) smelt / work the bellows"
 
-dhuktAckay: "(you) made us work the bellows, melt or reduce to a liquid state (m.)"
+dhuknar: "(they) smelt / work the bellows"
 
-dhukor: "(they) will work the bellows, melt or reduce to a liquid state"
+dhuktAckay: "(you) made us work smelt / work the bellows (m.)"
+
+dhukor: "(they) will smelt / work the bellows"
 
 dIghA: "long"
 
@@ -188,7 +190,7 @@ emhay: "our, of ours"
 
 En: "i (1p s.)"
 
-endr: "what, where"
+ender: "what, where"
 
 Engan: "(to) me"
 
@@ -262,11 +264,11 @@ katthan: "(to) talk, conversation, words, message, matter, point, remark, speech
 
 keras: "(he) went"
 
-khambhA: "furcated post or tree, parting of two branches, crotch, indented tail"
+kallA: "furcated post or tree, parting of two branches, crotch, indented tail"
 
-kerkeTan: "(to) the sparrow bird"
+kerkeTTan: "(to) the sparrow bird"
 
-kerkeTAgahi: "(of) the sparrow bird's"
+kerkeTTA: "the sparrow bird"
 
 khasrA-khusrU: "with pruritus, extremely itchy skinned"
 
@@ -304,7 +306,7 @@ lagyar: "(they) were, began"
 
 lakkar: "(they were) busy"
 
-lekhA: "like (conformity, resemblance)"
+lekkhA: "like (conformity, resemblance)"
 
 lodhA: "the Lodha tribe"
 
@@ -316,7 +318,7 @@ malA: "no, not"
 
 malam: "not at all"
 
-manA: "become"
+manA2: "become (conjuctive)"
 
 manAlagyar: "started to become, began to be"
 
@@ -352,11 +354,11 @@ mUnO-jharan: "(to) fresh rice-beer, first beer obtained from rice malt"
 
 munjA: "extremity, beginning, head-point, end, end-point"
 
-nanA: "do"
+nanA2: "do (conjuctive)"
 
-naRti: "windpipe, trachea, throat"
+narTi: "windpipe, trachea, throat"
 
-naRtin: "(to) windpipe, trachea, throat"
+narTin: "(to) windpipe, trachea, throat"
 
 natgyar: "(they) pulled"
 
@@ -402,9 +404,9 @@ pedxar: "(they) pinched, squeezed, strangled"
 
 pEsas: "(he) commanded, ordered"
 
-pOldar: "(you pl.) are unable, fail, do not suceed"
+poldar: "(you pl.) are unable, fail, do not suceed"
 
-pOllas: "(he) was unable, failed, did not succeed"
+pollas: "(he) was unable, failed, did not succeed"
 
 pOsnA: "to feed, rear (an animal), to bring up (a child), to tame, to domesticate, to worship"
 
@@ -420,7 +422,7 @@ raI: "(she, it) is"
 
 roA-xall: "rice fields, paddy fields (specifically the type with transplanted rice-seedlings)"
 
-sahA: "bear, put up with, stand"
+sahA2: "bear, put up with, stand (conjunctive)"
 
 sajjar: "(they) put into, dropped, poured"
 
@@ -428,21 +430,23 @@ sangem: "along with, together"
 
 sAr: "(abuse) silly, stupid"
 
-saRsItI: "(from, with, through) pincers, blacksmith's tongs"
+saRsI: "pincers, blacksmith's tongs"
 
 singAr-hIrAguTThin: "(to) diamond ornaments and decorations"
 
 sonA-rUpA: "gold and silver"
 
-taiyas: "(he) sent"
+taiyyas: "(he) sent"
 
-tAnim: "oneself, he himself, she herself, it itself, they themself"
+tanim: "oneself, he himself, she herself, it itself, they themself"
 
 telA-xoppan: "(to) a small or young tree of the Coromandel ebony or the East Indian ebony (Diospyros melanoxylon), better known as Kendu or Tendu"
 
-tErA: "thirteen (13)"
+terA: "thirteen (13)"
 
 Thakckay: "(you) deceived, cheated, tricked, allured away (m.)" 
+
+tI: "from, with, through"
 
 tundnar: "(they) pour, spill"
 
@@ -494,7 +498,7 @@ xEsran: "(to) neck, shoulders, part of neck of animals"
 
 xEser: "neck, shoulders, part of neck of animals"
 
-xOxAnU: "(a) behind; (b) afterwards, in later time, subsequently"
+xOxA: "(a) behind; (b) afterwards, in later time, subsequently"
 
 xOlA: "tail"
 

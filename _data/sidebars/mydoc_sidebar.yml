@@ -10,7 +10,7 @@ entries:
     output: web, pdf
     
     folderitems:
-    - title: The Lodhas and the Assurs
+    - title: The Lodhas and the Asurs
       url: /lodhar_dara_asurar.html
       output: web, pdf
   # - title:

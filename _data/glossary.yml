@@ -40,7 +40,7 @@ Alar: "people, humans"
 
 ambom: "(we excl.) will let go, set free, send away, desert, give up, forget behind, bequeath, pardon, excuse, leave"
 
-AnA: "say, tell"
+AnA2: "say, tell (conjunctive)"
 
 Andas: "(he) says, tells"
 
@@ -68,7 +68,7 @@ Ar: "they"
 
 arA: "and"
 
-arbAnakhrA: "wrestle, fight"
+arbAnakhrA2: "wrestle, fight (conjunctive)"
 
 Argahi: "their, of theirs"
 
@@ -214,7 +214,9 @@ gusan: "near, nearby, closeby"
 
 gUTi: "up to, until, till"
 
-handkArA: "throw up great flames, burst into flames, blaze violently"
+guTThin: "(plural marker) (to)"
+
+handkArA2: "throw up great flames, burst into flames, blaze violently"
 
 handkArO: "(it) will throw up great flames, will burst into flames, will blaze violently"
 
@@ -226,7 +228,7 @@ helras: "(he) began, started"
 
 helrar: "(they) began, started"
 
-hOAge: "(to, for) take, recieve, accept, transport, conduct"
+hoAge: "(to, for) take, recieve, accept, transport, conduct"
 
 hole: "(if ...) then"
 
@@ -244,7 +246,7 @@ kA: "or"
 
 kabsI-xall: "cotton field, cotton farm, cotton cultivation"
 
-kacRArA: "throw oneself upon the ground"
+kacRArA2: "throw oneself upon the ground"
 
 kair-koer: "onomatopoeia for confused wrangling"
 
@@ -278,7 +280,9 @@ kI: "and"
 
 kirkI-darA: "(she, it) went-and"
 
-kOrA: "enter, go in"
+kOrA: "(imperative) enter, go in (2s. m.) (2pl.)"
+
+kOrA2: "enter, go in (conjunctive)"
 
 kOrcas: "(he) entered, went in"
 
@@ -356,7 +360,7 @@ munjA: "extremity, beginning, head-point, end, end-point"
 
 nanA2: "do (conjuctive)"
 
-narTi: "windpipe, trachea, throat"
+narTI: "windpipe, trachea, throat"
 
 narTin: "(to) windpipe, trachea, throat"
 
@@ -378,9 +382,9 @@ nindar-kI: "filled-and"
 
 nU: "in, at"
 
-OlA: "burn, enflame"
+OlA2: "burn, enflame (conjuctive)"
 
-OlA-OlA: "burning away, combusting"
+OlA-OlA2: "burning away, combusting (conjunctive)"
 
 onAge: "to eat, drink"
 
@@ -388,13 +392,11 @@ Ond: "one (1)"
 
 ondrke: "(do) bring"
 
-ondrar: "(they) brought"
+ondrar-kI: "(they) brought-and"
 
-ormar: "everyone"
+ormar: "everyone, all"
 
-Ormar: "everyone, all"
-
-ormArim: "every single one"
+ormarim: "every single one"
 
 pannA: "iron, piece of iron, nail"
 
@@ -424,7 +426,7 @@ roA-xall: "rice fields, paddy fields (specifically the type with transplanted ri
 
 sahA2: "bear, put up with, stand (conjunctive)"
 
-sajjar: "(they) put into, dropped, poured"
+sajjar-kI: "(they) put into-and, dropped-and, poured-and"
 
 sangem: "along with, together"
 
@@ -458,11 +460,11 @@ ulA: "inner room, in, inside, under"
 
 ullA: "day"
 
-ullyA: "(she, it) burnt"
+ullyA-kI: "(she, it) was burned-and"
 
-ullyar: "(they) burnt"
+ullyar-kI: "(they) were burned-and"
 
-uphRArA: "move limbs irregularly, dance and prance like an angry child, writhe in agony of death"
+uphRArA2: "move limbs irregularly, dance and prance like an angry child, writhe in agony of death"
 
 uphRArnar: "(they) move limbs irregularly, dance and prance like an angry child, writhe in agony of death"
 

@@ -1,3 +1,4 @@
+---
 title: The Oraon King of Rohtas
 tags: 
 keywords: 
@@ -6,6 +7,7 @@ summary:
 sidebar: mydoc_sidebar
 permalink: ruidasta_kurukh_belas.html
 toc: false
+---
 
 <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Ort.}}">Ort</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.bēlas.}}">bēlas</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.arā.}}">arā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.bī̃ṛī.}}">bī̃ṛī</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.rāhcar.}}">rāhcar</a>; <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ār.}}">ār</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ge.}}">ge</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.oṇṭā.}}">oṇṭā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ekl ā.}}">eklā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.taṅgdas.}}">taṅgdas</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.rāhcas.}}">rāhcas</a>.
 

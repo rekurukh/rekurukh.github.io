@@ -13,6 +13,11 @@ entries:
     - title: The Lodhas and the Asurs
       url: /lodhar_dara_asurar.html
       output: web, pdf
+      
+    - title: The Oraon King of Rohtas
+      url: /ruidasta_kurukh_belas.html
+      output: web, pdf
+      
   # - title:
   #   output: pdf
   #   type: frontmatter

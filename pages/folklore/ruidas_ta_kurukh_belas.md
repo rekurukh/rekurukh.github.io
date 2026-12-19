@@ -9,8 +9,7 @@ permalink: ruidas_ta_kurukh_belas.html
 toc: false
 ---
 
-> The Hindu Puranas have a similar legend about one Haris Chandra and his queen Saivya, voluntary slaves in Benāres. But this Hindu variant is marred by the incredible and revolting rapacity of the Brahmin hermit Viswamitra. Whichever be the original sketch, we find this objectionable person replaced, in the Oraon account, by a deity who simply wants to test the king's virtue and recompense it.
-> – Grignard (p. 150)
+> The Hindu Puranas have a similar legend about one Haris Chandra and his queen Saivya, voluntary slaves in Benāres. But this Hindu variant is marred by the incredible and revolting rapacity of the Brahmin hermit Viswamitra. Whichever be the original sketch, we find this objectionable person replaced, in the Oraon account, by a deity who simply wants to test the king's virtue and recompense it. – Grignard (p. 150)
 
 # Ruidās tā Kũṛux Bēlas
 

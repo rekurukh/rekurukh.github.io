@@ -51,7 +51,7 @@ That version can be found in his book, [The Oraons of Chota Nagpur](https://arch
 
 ***
 
-## Sources:
+# Sources:
 
 Grignard, A. (1931). Hahn's Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 148-149. https://archive.org/details/in.ernet.dli.2015.124561/page/n157/
 

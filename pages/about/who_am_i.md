@@ -9,7 +9,7 @@ permalink: who_am_i.html
 toc: false
 ---
 
-<img src="images/IMG_9507.JPG" width="40" style="align:right">
+<img src="images/IMG_9507.JPG" width="320" height="200" style="align:right">
 
 I go by Anmol (he/him). I hold a degree in economics, sociology and political science from a university in Bengaluru. At the moment, I am a graduate student of social anthropology and international development. I happen to be a native speaker of Kurukh. My favorite drink is peach iced tea.
 
@@ -19,7 +19,7 @@ I go by Anmol (he/him). I hold a degree in economics, sociology and political sc
 
 With Love <3<br/>
 Anmol Kerketta<br/>
-<img src="images/rekurukh.png" height="5">
+<img src="images/rekurukh.png" width="15" height="11">
 
 **For formal and or academic conversations:** <a.kerketta@lse.ac.uk>
 

@@ -9,7 +9,7 @@ permalink: who_am_i.html
 toc: false
 ---
 
-<img src="images/IMG_9507.JPG" width="120" style="float:right">
+<img src="images/IMG_9507.JPG" width="40" style="align:right">
 
 I go by Anmol (he/him). I hold a degree in economics, sociology and political science from a university in Bengaluru. At the moment, I am a graduate student of social anthropology and international development. I happen to be a native speaker of Kurukh. My favorite drink is peach iced tea.
 
@@ -17,9 +17,9 @@ I go by Anmol (he/him). I hold a degree in economics, sociology and political sc
 
 एकाबिरी आलर तंघय अयंग-भख़न अकय सोभना ब'अनर, अदिन एन बुझुरा पोल्लदन। नेखय भख़ा सोभना मा तली? एंगागे कुँड़ुख़ कत्था, एक'अम भख़ा लेक्खा, ओण्टे कमहड़ बेसे तली, ख़ेख़ेलन बुझुरा-एरा गे। इंरेजी नू आनका र'ई, निम्हय गुसन एकला कुटासिद र'ओ होले गोट्टा ख़ेख़ेल पन्ना बेसेम एत्थरो। अओंगे नन्ना-नन्ना कमहड़ उइना चहि। बरना परियाता कुँड़ख़रिन कुँड़ुख़ नुम मल्ला, पहेँ फ़्रेंच दरा जॅपनीज़ नू हूँ दाओले कसनखरा गे अख़ना चहि।
 
-With Love <3
-Anmol Kerketta
-<img src="images/rekurukh.png" height="12">
+With Love <3<br/>
+Anmol Kerketta<br/>
+<img src="images/rekurukh.png" height="5">
 
 **For formal and or academic conversations:** <a.kerketta@lse.ac.uk>
 

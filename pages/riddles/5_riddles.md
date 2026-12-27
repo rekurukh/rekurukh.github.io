@@ -72,7 +72,7 @@ When he was born, he had four legs. When he grew up, he had only two legs. When 
 
 <details>
   <summary>Who is he?</summary>
-  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Al-xadd.}}">Āl-xadd</a>. A human child.
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Al.}}">Āl</a>. A human.
 </details>
 
 ***

@@ -18,6 +18,14 @@ entries:
       url: /ruidas_ta_kurukh_belas.html
       output: web, pdf
 
+  - title: Riddles
+    output: web, pdf
+
+    folderitems:
+    - title: 5 Riddles
+      url: /5_riddles.html
+      output: web, pdf
+  
   - title: About
     output: web, pdf
 

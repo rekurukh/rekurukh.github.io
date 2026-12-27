@@ -108,7 +108,7 @@ A black goat with white flesh.
 
 <details>
   <summary>Do you know?</summary>
-  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.mAsI.}}">Māsī</a>. The black gram (<i>uraid daal</i>).
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.mAsI.}}">Māsī</a>. The black gram (<i>uraid</i> bean).
 </details>
 
 ***

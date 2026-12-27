@@ -33,6 +33,10 @@ entries:
     - title: Who am I?
       url: /who_am_i.html
       output: web, pdf
+    
+    - title: In the pipeline
+      url: /pipeline.html
+      output: web, pdf
       
   # - title:
   #   output: pdf

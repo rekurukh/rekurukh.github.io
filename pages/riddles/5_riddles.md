@@ -47,8 +47,37 @@ details[open] > summary::before {
 }
  </style>
 
+<a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.pandrA.}}">Pandrā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.bhair.}}">bhair</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.rAhcar.}}">rāhcar</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Ar.}}">ār</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.gusan.}}">gusan</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.oNTA.}}">oṇṭā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.asmA.}}">asmā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.rAhcA.}}">rāhcā</a>. <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.idin.}}">Idin</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.caudA.}}">caudā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.sannI.}}">sannī</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.bhair.}}">bhair</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Ond.}}">ōnd</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.mokkhar.}}">mokkhar</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.darA.}}">darā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.kOhas.}}">kȭhas</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ge.}}">ge</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.phIn.}}">phīn</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.saOsem.}}">saȭsem</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ciccar.}}">ciccar</a>. <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.endrA.}}">Endrā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.talI.}}">talī</a>?
 
 <details>
   <summary>What is it?</summary>
-  The moon.
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.candO.}}">Candō</a>. The moon.
+</details>
+
+<a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.kundras.}}">Kundras</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xanE.}}">xanē</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.nAx.}}">nāx</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xeDD.}}">xeḍḍ</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.rAhcas.}}">rāhcas</a>; <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.jOx.}}">jȭx</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.manjas.}}">mañjas</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xanE.}}">xanē</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ER.}}">ē̃ṛ</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xeDD.}}">xeḍḍ</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.manjA.}}">mañjā</a>; <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.pacgI.}}">pacgī</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.manjas.}}">mañjas</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xanE.}}">xanē</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.mUnd.}}">mūnd</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xeDD.}}">xeḍḍ</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.manjA.}}">mañjā</a>. <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.nE.}}">Nē</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.taldas.}}">taldas</a>?
+
+<details>
+  <summary>Who is he?</summary>
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Al-xadd.}}">Āl-xadd</a>. A human child.
+</details>
+
+<a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ort.}}">Ort</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Alas.}}">ālas</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.tanghay.}}">taṅghay</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Alo.}}">ālo</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.guTThI.}}">guṭṭhī</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.nU.}}">nū</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.cicc.}}">cicc</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.lagAbAcas-darA.}}">lagābācas-darā</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.alkhdas.}}">alkhdas</a>: ‘<a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.akkU.}}">Akkū</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.engan.}}">eṅgan</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.DhibA.}}">ḍhibā</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.xakkhrO.}}">xakkhr’ō</a>’. <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Is.}}">Īs</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.nEtanghay.}}">nētaṅghay</a>?
+
+<details>
+  <summary>This is who?</summary>
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.kumbhAras.}}">Kumbhāras</a>. The potter.
+</details>
+
+<a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.Alarin.}}">Ālarin</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.IrI-kI.}}">īrī-kī</a>, <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.balin.}}">balin</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.muccI.}}">muccī</a>? <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.nE.}}">Nē</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.talI.}}">talī</a>?
+
+<details>
+  <summary>Who is she?</summary>
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ghUnghI.}}">Ghūṅghī</a>. The snail.
+</details>
+
+<a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.moxArO.}}">Moxārō</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.khasI.}}">khãsī</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.gahi.}}">gahi</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.paNDrU.}}">paṇḍrū</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.ahRA.}}">ahṛā</a>. <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.adin.}}">Adin</a> <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.axdar.}}">axdar</a>?
+
+<details>
+  <summary>Do you know?</summary>
+  <a href="#" data-toggle="tooltip" data-original-title="{{site.data.glossary.mAsI.}}">Māsī</a>. The black gram (<i>uraid daal</i>).
 </details>

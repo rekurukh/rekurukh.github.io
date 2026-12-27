@@ -11,7 +11,7 @@ toc: false
 
 {% include callout.html content="Dharmes tests a king's virtue and rewards him. This story explains the Kurkhar's oral traditions with regard to the origins of Rohtasgarh, Bihar, named after the king's son and heir in this story. Having striking similarities with a legend from the Puranas, it offers an insight into the shared roots of Sarnaism and Hinduism." type="info" %}
 
-The Oraons are one of few Dravidian ethnic groups that claim historical origin from the Rohtasgarh fort in Bihar. The Rohtas district does not have any significant Oraon population, though they do frequently make pilgrimage to the fortress from different parts of the country.
+The Oraons are one of few Dravidian ethnic groups that _claim_ historical origin from the Rohtasgarh fort in Bihar. The Rohtas district does not have any significant Oraon population, though they do frequently make pilgrimage to the fortress from different parts of the country.
 
 This is a Kurukh legend about the fort, first recorded by Hahn in 1905, and republished by Grignard in 1931. In his annotations, Grignard mentions the existence of a similar legend in the Hindu Puranas. Naturally, I became curious about that version.
 

@@ -16,9 +16,14 @@ toc: false
 }
 
 summary {
-  font-weight: bold;
   margin: -0.5em -0.5em 0;
   padding: 0.5em;
+  list-style: none;
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;
 }
 
 details[open] {
@@ -29,10 +34,21 @@ details[open] summary {
   border-bottom: 1px solid #aaaaaa;
   margin-bottom: 0.5em;
 }
+
+ summary::before {
+  content: "▶";
+  display: inline-block;
+  margin-right: 8px;
+  transition: transform 0.2s ease;
+}
+
+details[open] > summary::before {
+  transform: rotate(90deg);
+}
  </style>
 
 
 <details>
-  <summary>Details</summary>
-  Something small enough to escape casual notice.
+  <summary>What is it?</summary>
+  The moon.
 </details>

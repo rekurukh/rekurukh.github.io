@@ -88,6 +88,11 @@ toc: true
 </thead>
 <tbody>
 <tr>
+<td markdown="span">Lost media</td>
+<td markdown="span">A list of stuff / rare resources I need help finding.</td>
+<td markdown="span"><span class="label label-default">Planned</span> Apr 2027</td>
+</tr>
+<tr>
 <td markdown="span">Astrology</td>
 <td markdown="span">Stars, constellations, and their etymologies.</td>
 <td markdown="span"><span class="label label-default">Planned</span> Apr 2027</td>

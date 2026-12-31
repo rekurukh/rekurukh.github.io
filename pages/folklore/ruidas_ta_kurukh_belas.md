@@ -61,6 +61,6 @@ There is a lot here that one can speculate about. In the Hindu Purana, Harishcha
 
 Debroy, B. (Trans.) (2019). The Markandeya Purana. Penguin Books.
 
-Grignard, A. (1931). Hahn’s Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 150-152. https://archive.org/details/in.ernet.dli.2015.124561/page/n159/
+Grignard, A. (1931). Hahn’s Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 150-152. <https://archive.org/details/in.ernet.dli.2015.124561/page/n159/>
 
-Hahn, F. (1905). Kurukh Folk-lore: In the original. Bengal Secratariat Book Depot: Calcutta. pp. 54-55. https://archive.org/details/dli.csl.5709/page/n59/
+Hahn, F. (1905). Kurukh Folk-lore: In the original. Bengal Secratariat Book Depot: Calcutta. pp. 54-55. <https://archive.org/details/dli.csl.5709/page/n59/>

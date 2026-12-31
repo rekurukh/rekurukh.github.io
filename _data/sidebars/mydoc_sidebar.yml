@@ -26,13 +26,13 @@ entries:
       url: /5_riddles.html
       output: web, pdf
       
-  - title: Blog
-    output: web, pdf
+#  - title: Blog
+#    output: web, pdf
 
-    folderitems:
-    - title: In favour of extinction
-      url: /in_favour_of_extinction.html
-      output: web, pdf
+#    folderitems:
+#    - title: In favour of extinction
+#      url: /in_favour_of_extinction.html
+#      output: web, pdf
   
   - title: About
     output: web, pdf

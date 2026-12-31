@@ -30,7 +30,7 @@ entries:
     output: web, pdf
 
     folderitems:
-    - title: In favour of extiction
+    - title: In favour of extinction
       url: /in_favour_of_extinction.html
       output: web, pdf
   

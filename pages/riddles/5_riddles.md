@@ -115,6 +115,6 @@ A black goat with white flesh.
 
 # Sources
 
-Grignard, A. (1931). Hahn’s Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 167-171. https://archive.org/details/in.ernet.dli.2015.124561/page/n177/
+Grignard, A. (1931). Hahn’s Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 167-171. <https://archive.org/details/in.ernet.dli.2015.124561/page/n177/>
 
-Hahn, F. (1905). Kurukh Folk-lore: In the original. Bengal Secratariat Book Depot: Calcutta. pp. 70-73. https://archive.org/details/dli.csl.5709/page/n77/
+Hahn, F. (1905). Kurukh Folk-lore: In the original. Bengal Secratariat Book Depot: Calcutta. pp. 70-73. <https://archive.org/details/dli.csl.5709/page/n77/>

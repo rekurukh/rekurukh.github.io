@@ -53,8 +53,8 @@ That version can be found in his book, [The Oraons of Chota Nagpur](https://arch
 
 # Sources
 
-Grignard, A. (1931). Hahn's Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 148-149. https://archive.org/details/in.ernet.dli.2015.124561/page/n157/
+Grignard, A. (1931). Hahn's Oraon Folk-lore in the Original: A critical text with translations and notes. Spectrum Publications: Guwahati, Delhi. pp. 148-149. <https://archive.org/details/in.ernet.dli.2015.124561/page/n157/>
 
-Hahn, F. (1905). Kuru<u>kh</u> Folk-lore: In the original. Bengal Secratariat Book Depot: Calcutta. pp. 56-57. https://archive.org/details/dli.csl.5709/page/n63/
+Hahn, F. (1905). Kuru<u>kh</u> Folk-lore: In the original. Bengal Secratariat Book Depot: Calcutta. pp. 56-57. <https://archive.org/details/dli.csl.5709/page/n63/>
 
-Roy, S. C. (1915). The Orāons of Chōtā Nāgpur: Their history, economic life, and social organization. The Brahmo Mission Press: Calcutta; The Bar Library: Ranchi. pp. 455-463, 470-476. https://archive.org/details/in.ernet.dli.2015.277270/page/454/
+Roy, S. C. (1915). The Orāons of Chōtā Nāgpur: Their history, economic life, and social organization. The Brahmo Mission Press: Calcutta; The Bar Library: Ranchi. pp. 455-463, 470-476. <https://archive.org/details/in.ernet.dli.2015.277270/page/454/>
